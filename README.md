@@ -16,7 +16,7 @@ connect to Catalog yet.
 CICD-1 Lab 1 
  
 Browser / Swagger 
-
+ 
        | 
        +--> Catalog Service :8081 --> temporary Product List<> 
        | 
