@@ -15,7 +15,7 @@ productId is for a product in the Catalog Service, but this service does not
 connect to Catalog yet.
 CICD-1 Lab 1 
  
-Browser / Swagger 
+Browser /  Swagger 
  
        | 
        +--> Catalog Service :8081 --> temporary Product List<> 
